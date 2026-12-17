@@ -1,0 +1,17 @@
+{
+  "name": "live2d-psd-lint",
+  "description": "Zero-dependency D library for validating Live2D Cubism PSD layer manifests: canonical 7-part group checks, _L/_R symmetry pairing, rig readiness scoring, and hygiene diagnostics.",
+  "homepage": "https://makevtuber.com/live2d-layer-splitter",
+  "authors": [
+    "FrameKit Lab"
+  ],
+  "copyright": "Copyright © 2026, FrameKit Lab",
+  "license": "MIT",
+  "targetType": "library",
+  "sourcePaths": [
+    "source"
+  ],
+  "importPaths": [
+    "source"
+  ]
+}
